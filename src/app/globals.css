@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+html{
+  font-family: var(--font-poppins);
+}
+body{
+
+  background: linear-gradient(120deg, #0d1e1c, #163833, #0d1e1c);
+
+}
+.banner{
+  
+    /* background-image:url("/state4.jpg"); /* img state4 is lookin awesome , also 5,   */
+/* background: linear-gradient(120deg, #193632, #2c6f66, #193632); */
+background: linear-gradient(120deg, #0d1e1c, #163833, #0d1e1c);
+    background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  z-index: 1;
+}
+
+.about-us{
+   background-image:url("/state2.jpg"); /* img state4 is lookin awesome , also 5, */ 
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  z-index: 1;
+}
+.spin {
+  /* ensures smooth 3D rendering context */
+  transform-style: preserve-3d; 
+  animation: spinX 30s infinite linear;
+}
+
+@keyframes spinX {
+  
+  0% {
+    /* At 15 seconds, it hits the exact mirrored profile (180°) */
+    transform: scale(0deg); 
+  }
+  100%{
+        transform: scale(180deg); 
+  }
+  
+}
